@@ -16,7 +16,7 @@ Pada bab ini, dipelajari dasar-dasar bahasa pemrograman Go, mulai dari pengenala
 
 File: `main.go`
 
-Lokasi: `BAB 1 | Pengenalan-Installasi-Golang/practice/main.go`
+Lokasi: `BAB 1 | Pengenalan Installasi Golang/practice/main.go`
 
 ```go
 package main
