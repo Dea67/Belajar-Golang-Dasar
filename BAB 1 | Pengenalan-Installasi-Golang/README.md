@@ -34,19 +34,13 @@ Program tersebut menggunakan package `fmt` untuk menampilkan teks ke terminal. F
 
 ### 1. Pengecekan Versi Go
 
-Memastikan Go telah terinstal dengan benar melalui perintah `go version`.
-
 ![Pengecekan versi Go](screenshots/01-go-version.png)
 
 ### 2. Inisialisasi Project
 
-Melakukan inisialisasi project Go menggunakan perintah `go mod init`.
-
 ![Inisialisasi project](screenshots/02-init-project.png)
 
 ### 3. Menjalankan Program Pertama
-
-Menjalankan program menggunakan perintah `go run main.go` dan menampilkan teks `Hello, Friend` pada terminal.
 
 ![Hasil program Hello Friend](screenshots/03-hello-friend.png)
 
