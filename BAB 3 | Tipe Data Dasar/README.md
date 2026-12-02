@@ -2,30 +2,37 @@
 
 # Bab 3 - Tipe Data Dasar
 
-## Deskripsi
+Dokumentasi praktik pembelajaran Golang dasar berdasarkan tutorial SantriKoding: Tipe Data Dasar.
 
-Bab ini membahas tipe data dasar dalam bahasa pemrograman Go serta cara mendeklarasikan variabel dan melakukan konversi tipe data.
+## Materi
 
-## Materi yang Dipelajari
+Pada bab ini, dipelajari tipe data dasar dalam bahasa pemrograman Go, mulai dari tipe data angka, string, dan boolean hingga deklarasi variabel dan konversi tipe data.
 
-- Tipe data integer untuk bilangan bulat.
-- Tipe data float untuk bilangan desimal.
+- Tipe data integer untuk menyimpan bilangan bulat.
+- Tipe data float untuk menyimpan bilangan desimal.
 - Tipe data string untuk menyimpan teks.
-- String multi-baris menggunakan backtick.
-- Tipe data boolean (`true` dan `false`).
-- Deklarasi variabel tanpa menyebutkan tipe secara eksplisit (*type inference*).
+- String multi-baris menggunakan tanda backtick.
+- Tipe data boolean untuk menyimpan nilai `true` atau `false`.
+- Deklarasi variabel tanpa menyebutkan tipe secara eksplisit.
 - Zero value atau nilai awal otomatis pada variabel.
 - Konversi tipe data.
 
-## Cara Menjalankan
+## Source Code
 
-Jalankan program melalui terminal menggunakan perintah:
+File: `main.go`
 
-```bash
-go run main.go
-```
+Lokasi: `BAB 3 | Tipe Data Dasar/practice/main.go`
 
-## Screenshotn Output
 
-![Hasil program Bab 3](screenshots/01-hasil-program.png)
+Program tersebut menampilkan beberapa tipe data dasar dalam Go, mendeklarasikan variabel dengan dan tanpa tipe eksplisit, serta menunjukkan zero value dan konversi tipe data.
+
+## Hasil Praktik
+
+Berikut merupakan hasil praktik dari materi Tipe Data Dasar Golang.
+
+![Hasil praktik tipe data dasar](screenshots/01-hasil-program.png)
+
+## Referensi
+
+[SantriKoding - Belajar Golang Dasar](https://santrikoding.com/tutorial-set/belajar-golang-dasar)
 
