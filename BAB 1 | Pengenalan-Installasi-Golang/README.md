@@ -1,34 +1,22 @@
-# BAB 1 - Pengenalan dan Instalasi Golang
+# Bab 1 - Pengenalan Dan Instalasi Golang
 
-## Overview
+Dokumentasi praktik pembelajaran Golang dasar berdasarkan tutorial SantriKoding: Pengenalan dan Instalasi Golang.
 
-Bab ini merupakan tahap awal pembelajaran bahasa pemrograman Go (Golang). Materi berfokus pada pengenalan Go, persiapan lingkungan pengembangan, serta pembuatan program sederhana sebagai praktik pertama.
+## Materi
 
-## Learning Objectives
+Pada bab ini, dipelajari dasar-dasar bahasa pemrograman Go, mulai dari pengenalan bahasa, instalasi, hingga pembuatan program pertama.
 
-Setelah menyelesaikan materi ini, diharapkan dapat:
-
-- Mengenal bahasa pemrograman Go.
-- Memahami proses instalasi Go.
-- Memeriksa versi Go yang terpasang.
-- Menginisialisasi project Go.
-- Membuat dan menjalankan program sederhana.
-
-## Environment Setup
-
-Pengecekan instalasi Go dilakukan melalui terminal menggunakan perintah:
-
-```bash
-go version
-```
-
-Perintah tersebut digunakan untuk melihat versi Go yang terpasang pada sistem.
+- Pengenalan bahasa pemrograman Go (Golang).
+- Instalasi Go dan pengecekan versi melalui terminal.
+- Inisialisasi project menggunakan `go mod init`.
+- Pengenalan struktur dasar program Go.
+- Membuat dan menjalankan program sederhana menggunakan `go run`.
 
 ## Source Code
 
-**File:** `main.go`
+File: `main.go`
 
-Lokasi: `practice/main.go`
+Lokasi: `BAB 1 | Pengenalan-Installasi-Golang/practice/main.go`
 
 ```go
 package main
@@ -40,39 +28,28 @@ func main() {
 }
 ```
 
-### Code Explanation
+Program tersebut menggunakan package `fmt` untuk menampilkan teks ke terminal. Fungsi `main()` merupakan titik awal eksekusi program.
 
-- `package main`: Menentukan package utama program.
-- `import "fmt"`: Mengimpor package untuk operasi input dan output.
-- `func main()`: Fungsi utama yang menjadi titik awal eksekusi program.
-- `fmt.Println()`: Menampilkan teks ke terminal.
+## Hasil Praktik
 
-## Execution
+### 1. Pengecekan Versi Go
 
-Program dijalankan menggunakan perintah:
+Memastikan Go telah terinstal dengan benar melalui perintah `go version`.
 
-```bash
-go run main.go
-```
+![Pengecekan versi Go](screenshots/01-go-version.png)
 
-Perintah tersebut dijalankan dari direktori `practice/`.
+### 2. Inisialisasi Project
 
-## Practice Documentation
+Melakukan inisialisasi project Go menggunakan perintah `go mod init`.
 
-Hasil praktik dan dokumentasi visual disimpan dalam folder `screenshots/`.
+![Inisialisasi project](screenshots/02-init-project.png)
 
-| No. | Dokumentasi | File |
-|---|---|---|
-| 01 | Pengecekan versi Go | `01-go-version.png` |
-| 02 | Inisialisasi project | `02-init-project.png` |
-| 03 | Eksekusi program pertama | `03-hello-friend.png` |
+### 3. Menjalankan Program Pertama
 
-*Screenshot akan ditambahkan setelah setiap tahapan praktik selesai.*
+Menjalankan program menggunakan perintah `go run main.go` dan menampilkan teks `Hello, Friend` pada terminal.
 
-## Reference
+![Hasil program Hello Friend](screenshots/03-hello-friend.png)
 
-- [SantriKoding - Belajar Golang Dasar #1: Pengenalan dan Instalasi Golang](https://santrikoding.com/belajar-golang-dasar-1-pengenalan-installasi-golang)
+## Referensi
 
----
-
-*Chapter 01 - Go Fundamentals*
+[SantriKoding - Belajar Golang Dasar #1: Pengenalan dan Instalasi Golang](https://santrikoding.com/belajar-golang-dasar-1-pengenalan-installasi-golang)
