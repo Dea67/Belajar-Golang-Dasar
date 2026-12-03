@@ -10,10 +10,10 @@ Berikut merupakan rencana materi yang akan dipelajari:
 
 | No. | Topik | Status |
 |---|---|---|
-| 01 | Pengenalan dan Instalasi Go | In Progress |
-| 02 | Struktur Dasar Program | Planned |
-| 03 | Tipe Data Dasar | Planned |
-| 04 | Variable | Planned |
+| 01 | Pengenalan dan Instalasi Go | Completed |
+| 02 | Struktur Dasar Program | Completed |
+| 03 | Tipe Data Dasar | Completed |
+| 04 | Variable | Completed |
 | 05 | Konstanta | Planned |
 | 06 | Operator | Planned |
 | 07 | Control Flow | Planned |
@@ -24,24 +24,6 @@ Berikut merupakan rencana materi yang akan dipelajari:
 | 12 | Method | Planned |
 | 13 | Interface | Planned |
 
-## Repository Organization
-
-Materi pembelajaran dikelompokkan berdasarkan bab. Setiap direktori menyediakan tempat tersendiri untuk menyimpan source code, dokumentasi, dan bukti praktik.
-
-```text
-Belajar-Golang-Dasar/
-│
-├── BAB 1 | Pengenalan-Installasi-Golang/
-│   ├── practice/
-│   ├── screenshots/
-│   └── README.md
-│
-├── go.mod
-├── README.md
-└── .gitignore
-```
-
-Struktur direktori akan dikembangkan seiring bertambahnya materi pembelajaran.
 
 ## Execution
 
