@@ -20,7 +20,7 @@ Lokasi: `BAB 5 | Konstanta (Constant)/practice/constant.go`
 
 ## Hasil Praktik
 
-![Hasil Praktik](screenshots/01-hasil-program-konstanta.pngpng)
+![Hasil Praktik](screenshots/01-hasil-program-konstanta.png)
 
 ## Referensi
 
